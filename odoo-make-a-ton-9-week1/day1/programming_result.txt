@@ -1,0 +1,21 @@
+Day 1 - Programming Baseline Assessment Result
+Timestamp: 2026-12-28 14:58:45
+Score: 10/15
+Percentage: 66.67%
+
+Breakdown:
+Q01 [Beginner]: CORRECT | Your answer: 'C' | Expected: C
+Q02 [Beginner]: CORRECT | Your answer: 'B' | Expected: B
+Q03 [Beginner]: CORRECT | Your answer: '1' | Expected: 1
+Q04 [Beginner]: CORRECT | Your answer: 'D' | Expected: D
+Q05 [Beginner]: CORRECT | Your answer: 'str' | Expected: str
+Q06 [Intermediate]: CORRECT | Your answer: '12' | Expected: 12
+Q07 [Intermediate]: CORRECT | Your answer: '10' | Expected: 10
+Q08 [Intermediate]: CORRECT | Your answer: 'B' | Expected: B
+Q09 [Intermediate]: CORRECT | Your answer: '0' | Expected: 0
+Q10 [Intermediate]: CORRECT | Your answer: 'C' | Expected: C
+Q11 [Practical]: INCORRECT | Your answer: 'trur' | Expected: Passes all test cases
+Q12 [Practical]: INCORRECT | Your answer: 'Passes all test cases' | Expected: Passes all test cases
+Q13 [Practical]: INCORRECT | Your answer: 'nil' | Expected: Passes all test cases
+Q14 [Practical]: INCORRECT | Your answer: 'nil' | Expected: Passes all test cases
+Q15 [Practical]: INCORRECT | Your answer: 'nil' | Expected: Passes all test cases
